@@ -1,0 +1,6 @@
+build/
+built/
+*.exe
+.vscode/
+.vs/
+out/
